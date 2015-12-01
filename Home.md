@@ -96,7 +96,7 @@ outputProject($nd);
 $ drush @sln7dev scr test/node.class.test.drush
 ```
 
-```php
+```
 title: Class15
 type: sln_project_360
 status: 1
