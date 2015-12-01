@@ -3,7 +3,9 @@ Welcome to the dlib wiki!
 
 ##### Example 
 
-``` $ cat test/node.class.test.drush
+``` 
+$ cat test/node.class.test.drush
+```
 
 ```php
 #!/usr/bin/env drush
@@ -90,8 +92,9 @@ outputProject($nd);
 
 ##### Output
 
-``` drush @sln7dev scr test/node.class.test.drush
-
+``` 
+$ drush @sln7dev scr test/node.class.test.drush
+```
 
 ```php
 title: Class15
